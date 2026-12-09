@@ -1,15 +1,33 @@
 {
-  "generated_at": "2026-12-09 05:15 UTC",
+  "generated_at": "2026-12-09 22:57 UTC",
   "date": "2026-12-09",
   "total": 34,
-  "live_count": 30,
-  "buy_count": 5,
-  "sell_count": 9,
-  "hold_count": 20,
+  "live_count": 33,
+  "buy_count": 8,
+  "sell_count": 8,
+  "hold_count": 18,
   "top_bull": [
+    {
+      "name": "中通快递",
+      "symbol": "ZTO",
+      "score": 2,
+      "rec": "谨慎买入"
+    },
+    {
+      "name": "苹果",
+      "symbol": "AAPL",
+      "score": 1,
+      "rec": "谨慎买入"
+    },
     {
       "name": "特斯拉",
       "symbol": "TSLA",
+      "score": 1,
+      "rec": "谨慎买入"
+    },
+    {
+      "name": "贵州茅台",
+      "symbol": "600519.SS",
       "score": 1,
       "rec": "谨慎买入"
     },
@@ -18,37 +36,19 @@
       "symbol": "562500.SS",
       "score": 1,
       "rec": "谨慎买入"
-    },
-    {
-      "name": "国电南瑞",
-      "symbol": "600406.SS",
-      "score": 1,
-      "rec": "谨慎买入"
-    },
-    {
-      "name": "中科曙光",
-      "symbol": "603019.SS",
-      "score": 1,
-      "rec": "谨慎买入"
-    },
-    {
-      "name": "双环传动",
-      "symbol": "002472.SZ",
-      "score": 1,
-      "rec": "谨慎买入"
     }
   ],
   "top_bear": [
     {
       "name": "英伟达",
       "symbol": "NVDA",
-      "score": -2,
+      "score": -1,
       "rec": "谨慎卖出"
     },
     {
-      "name": "贵州茅台",
-      "symbol": "600519.SS",
-      "score": -2,
+      "name": "微软",
+      "symbol": "MSFT",
+      "score": -1,
       "rec": "谨慎卖出"
     },
     {
