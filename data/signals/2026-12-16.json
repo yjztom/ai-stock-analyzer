@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 03:20 UTC",
+  "generated_at": "2026-12-16 09:23 UTC",
   "date": "2026-12-16",
   "total": 34,
   "live_count": 33,
@@ -10,6 +10,12 @@
     {
       "name": "微软",
       "symbol": "MSFT",
+      "score": 2,
+      "rec": "谨慎买入"
+    },
+    {
+      "name": "埃斯顿",
+      "symbol": "002747.SZ",
       "score": 2,
       "rec": "谨慎买入"
     },
@@ -28,12 +34,6 @@
     {
       "name": "中国平安",
       "symbol": "601318.SS",
-      "score": 1,
-      "rec": "谨慎买入"
-    },
-    {
-      "name": "平安银行",
-      "symbol": "000001.SZ",
       "score": 1,
       "rec": "谨慎买入"
     }
