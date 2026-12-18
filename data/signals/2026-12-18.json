@@ -1,21 +1,27 @@
 {
-  "generated_at": "2026-12-18 00:05 UTC",
+  "generated_at": "2026-12-18 14:31 UTC",
   "date": "2026-12-18",
   "total": 34,
   "live_count": 33,
   "buy_count": 9,
-  "sell_count": 6,
-  "hold_count": 19,
+  "sell_count": 10,
+  "hold_count": 15,
   "top_bull": [
     {
-      "name": "英伟达",
-      "symbol": "NVDA",
+      "name": "埃斯顿",
+      "symbol": "002747.SZ",
       "score": 2,
       "rec": "谨慎买入"
     },
     {
-      "name": "特斯拉",
-      "symbol": "TSLA",
+      "name": "谷歌",
+      "symbol": "GOOGL",
+      "score": 1,
+      "rec": "谨慎买入"
+    },
+    {
+      "name": "亚马逊",
+      "symbol": "AMZN",
       "score": 1,
       "rec": "谨慎买入"
     },
@@ -26,46 +32,40 @@
       "rec": "谨慎买入"
     },
     {
-      "name": "中国平安",
-      "symbol": "601318.SS",
-      "score": 1,
-      "rec": "谨慎买入"
-    },
-    {
-      "name": "平安银行",
-      "symbol": "000001.SZ",
+      "name": "招商银行",
+      "symbol": "600036.SS",
       "score": 1,
       "rec": "谨慎买入"
     }
   ],
   "top_bear": [
     {
+      "name": "科创50ETF",
+      "symbol": "588000.SS",
+      "score": -2,
+      "rec": "谨慎卖出"
+    },
+    {
+      "name": "英伟达",
+      "symbol": "NVDA",
+      "score": -1,
+      "rec": "谨慎卖出"
+    },
+    {
+      "name": "微软",
+      "symbol": "MSFT",
+      "score": -1,
+      "rec": "谨慎卖出"
+    },
+    {
+      "name": "腾讯控股",
+      "symbol": "0700.HK",
+      "score": -1,
+      "rec": "谨慎卖出"
+    },
+    {
       "name": "阿里巴巴",
       "symbol": "9988.HK",
-      "score": -1,
-      "rec": "谨慎卖出"
-    },
-    {
-      "name": "小米集团",
-      "symbol": "1810.HK",
-      "score": -1,
-      "rec": "谨慎卖出"
-    },
-    {
-      "name": "宁德时代",
-      "symbol": "300750.SZ",
-      "score": -1,
-      "rec": "谨慎卖出"
-    },
-    {
-      "name": "云从科技",
-      "symbol": "688327.SS",
-      "score": -1,
-      "rec": "谨慎卖出"
-    },
-    {
-      "name": "华自科技",
-      "symbol": "300490.SZ",
       "score": -1,
       "rec": "谨慎卖出"
     }
