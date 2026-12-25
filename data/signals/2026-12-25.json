@@ -1,18 +1,12 @@
 {
-  "generated_at": "2026-12-25 00:59 UTC",
+  "generated_at": "2026-12-25 15:21 UTC",
   "date": "2026-12-25",
   "total": 34,
   "live_count": 33,
-  "buy_count": 8,
-  "sell_count": 11,
-  "hold_count": 15,
+  "buy_count": 12,
+  "sell_count": 12,
+  "hold_count": 10,
   "top_bull": [
-    {
-      "name": "机器人50ETF",
-      "symbol": "562500.SS",
-      "score": 2,
-      "rec": "谨慎买入"
-    },
     {
       "name": "特斯拉",
       "symbol": "TSLA",
@@ -32,24 +26,24 @@
       "rec": "谨慎买入"
     },
     {
-      "name": "五粮液",
-      "symbol": "000858.SZ",
+      "name": "科创50ETF",
+      "symbol": "588000.SS",
+      "score": 1,
+      "rec": "谨慎买入"
+    },
+    {
+      "name": "中通快递",
+      "symbol": "ZTO",
       "score": 1,
       "rec": "谨慎买入"
     }
   ],
   "top_bear": [
     {
-      "name": "沪深300ETF",
-      "symbol": "510300.SS",
+      "name": "芯原股份",
+      "symbol": "688521.SS",
       "score": -3,
       "rec": "卖出"
-    },
-    {
-      "name": "科创AI ETF",
-      "symbol": "588190.SS",
-      "score": -2,
-      "rec": "谨慎卖出"
     },
     {
       "name": "微软",
@@ -66,6 +60,12 @@
     {
       "name": "阿里巴巴",
       "symbol": "9988.HK",
+      "score": -1,
+      "rec": "谨慎卖出"
+    },
+    {
+      "name": "小米集团",
+      "symbol": "1810.HK",
       "score": -1,
       "rec": "谨慎卖出"
     }
