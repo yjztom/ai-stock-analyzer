@@ -1,12 +1,18 @@
 {
-  "generated_at": "2026-12-29 03:22 UTC",
+  "generated_at": "2026-12-29 16:05 UTC",
   "date": "2026-12-29",
   "total": 34,
   "live_count": 33,
-  "buy_count": 5,
-  "sell_count": 12,
-  "hold_count": 17,
+  "buy_count": 9,
+  "sell_count": 9,
+  "hold_count": 16,
   "top_bull": [
+    {
+      "name": "平安银行",
+      "symbol": "000001.SZ",
+      "score": 2,
+      "rec": "谨慎买入"
+    },
     {
       "name": "特斯拉",
       "symbol": "TSLA",
@@ -20,25 +26,25 @@
       "rec": "谨慎买入"
     },
     {
-      "name": "平安银行",
-      "symbol": "000001.SZ",
+      "name": "中国平安",
+      "symbol": "601318.SS",
       "score": 1,
       "rec": "谨慎买入"
     },
     {
-      "name": "机器人50ETF",
-      "symbol": "562500.SS",
-      "score": 1,
-      "rec": "谨慎买入"
-    },
-    {
-      "name": "中科曙光",
-      "symbol": "603019.SS",
+      "name": "招商银行",
+      "symbol": "600036.SS",
       "score": 1,
       "rec": "谨慎买入"
     }
   ],
   "top_bear": [
+    {
+      "name": "埃斯顿",
+      "symbol": "002747.SZ",
+      "score": -2,
+      "rec": "谨慎卖出"
+    },
     {
       "name": "苹果",
       "symbol": "AAPL",
@@ -60,12 +66,6 @@
     {
       "name": "小米集团",
       "symbol": "1810.HK",
-      "score": -1,
-      "rec": "谨慎卖出"
-    },
-    {
-      "name": "西藏天路",
-      "symbol": "600326.SS",
       "score": -1,
       "rec": "谨慎卖出"
     }
